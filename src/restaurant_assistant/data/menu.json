@@ -1,0 +1,173 @@
+[
+  {
+    "id": "bilbos_second_breakfast",
+    "name": "Bilbo's Second Breakfast",
+    "category": "breakfast",
+    "description": "Two eggs, bacon, buttered toast and roasted tomatoes.",
+    "price": 12.99,
+    "allergens": [
+      "egg",
+      "milk",
+      "wheat"
+    ],
+    "vegetarian": false,
+    "vegan": false,
+    "available": true
+  },
+  {
+    "id": "samwise_potatoes",
+    "name": "Samwise's Po-tay-toes",
+    "category": "side",
+    "description": "Roasted potatoes with olive oil, rosemary and sea salt.",
+    "price": 4.99,
+    "allergens": [],
+    "vegetarian": true,
+    "vegan": true,
+    "available": true
+  },
+  {
+    "id": "shire_mushrooms",
+    "name": "Mushrooms of the Shire",
+    "category": "side",
+    "description": "Mushrooms sautéed in garlic and butter.",
+    "price": 5.99,
+    "allergens": [
+      "milk"
+    ],
+    "vegetarian": true,
+    "vegan": false,
+    "available": true
+  },
+  {
+    "id": "merry_pippin_pancakes",
+    "name": "Merry & Pippin's Pancakes",
+    "category": "breakfast",
+    "description": "Buttermilk pancakes with maple syrup.",
+    "price": 10.99,
+    "allergens": [
+      "milk",
+      "egg",
+      "wheat"
+    ],
+    "vegetarian": true,
+    "vegan": false,
+    "available": true
+  },
+  {
+    "id": "prancing_pony_burger",
+    "name": "Prancing Pony Burger",
+    "category": "entree",
+    "description": "Beef patty, cheddar, lettuce and tomato on a wheat bun.",
+    "price": 13.99,
+    "allergens": [
+      "milk",
+      "wheat"
+    ],
+    "vegetarian": false,
+    "vegan": false,
+    "available": true
+  },
+  {
+    "id": "ents_garden_burger",
+    "name": "Ent's Garden Burger",
+    "category": "entree",
+    "description": "Black bean patty, lettuce and tomato on a wheat bun with dairy-free dressing.",
+    "price": 11.99,
+    "allergens": [
+      "wheat"
+    ],
+    "vegetarian": true,
+    "vegan": true,
+    "available": true
+  },
+  {
+    "id": "gondor_chicken",
+    "name": "White City Roast Chicken",
+    "category": "entree",
+    "description": "Herb-roasted chicken with carrots and roasted potatoes.",
+    "price": 16.99,
+    "allergens": [],
+    "vegetarian": false,
+    "vegan": false,
+    "available": true
+  },
+  {
+    "id": "rivendell_salad",
+    "name": "Rivendell Garden Salad",
+    "category": "entree",
+    "description": "Mixed greens, cucumber, walnuts and lemon vinaigrette.",
+    "price": 10.99,
+    "allergens": [
+      "tree_nuts"
+    ],
+    "vegetarian": true,
+    "vegan": true,
+    "available": true
+  },
+  {
+    "id": "lothlorien_bread",
+    "name": "Lothlórien Honey Cakes",
+    "category": "dessert",
+    "description": "Honey-sweetened cakes made with butter, eggs and wheat flour.",
+    "price": 6.99,
+    "allergens": [
+      "milk",
+      "egg",
+      "wheat"
+    ],
+    "vegetarian": true,
+    "vegan": false,
+    "available": true
+  },
+  {
+    "id": "mount_doom_brownie",
+    "name": "Mount Doom Brownie",
+    "category": "dessert",
+    "description": "Warm chocolate brownie with vanilla ice cream.",
+    "price": 7.99,
+    "allergens": [
+      "milk",
+      "egg",
+      "wheat"
+    ],
+    "vegetarian": true,
+    "vegan": false,
+    "available": true
+  },
+  {
+    "id": "shire_apple_juice",
+    "name": "Shire Apple Juice",
+    "category": "drink",
+    "description": "Pressed apple juice.",
+    "price": 3.99,
+    "allergens": [],
+    "vegetarian": true,
+    "vegan": true,
+    "available": true
+  },
+  {
+    "id": "gandalf_tea",
+    "name": "Gandalf's Grey Tea",
+    "category": "drink",
+    "description": "Hot Earl Grey tea served without milk.",
+    "price": 2.99,
+    "allergens": [],
+    "vegetarian": true,
+    "vegan": true,
+    "available": true
+  },
+  {
+    "id": "fellowship_feast",
+    "name": "Fellowship Feast",
+    "category": "entree",
+    "description": "Roast beef, buttered potatoes and wheat dinner rolls.",
+    "price": 24.99,
+    "allergens": [
+      "milk",
+      "wheat"
+    ],
+    "vegetarian": false,
+    "vegan": false,
+    "available": false
+  }
+]
